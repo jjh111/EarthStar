@@ -1,0 +1,305 @@
+{
+  "mirrored_at": "2026-12-19T13:27:55.811Z",
+  "note": "Byte-for-byte copies of NOAA SWPC payloads and NASA DONKI's CME analyses, long arrays cut to their newest rows. Every record keeps upstream's own timestamps. Consulted by the Viewer only when upstream is unreachable from the browser.",
+  "max_rows": 720,
+  "total": 29,
+  "failed": 0,
+  "unchecked": [],
+  "files": [
+    {
+      "url": "DONKI/CMEAnalysis?startDate=2026-12-12&mostAccurateOnly=true",
+      "path": "donki/CMEAnalysis.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 9389,
+      "upstream_bytes": 9493,
+      "data_time": "2026-12-18T21:23Z",
+      "ok": true
+    },
+    {
+      "url": "/json/enlil_time_series.json",
+      "path": "swpc/json/enlil_time_series.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 162522,
+      "upstream_bytes": 1575663,
+      "data_time": "2026-12-22T07:01Z",
+      "ok": true
+    },
+    {
+      "url": "/json/geospace/geospace_dst_1_hour.json",
+      "path": "swpc/json/geospace/geospace_dst_1_hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 6047,
+      "upstream_bytes": 6727,
+      "data_time": "2026-12-19T14:23Z",
+      "ok": true
+    },
+    {
+      "url": "/json/geospace/geospace_dst_7_day.json",
+      "path": "swpc/json/geospace/geospace_dst_7_day.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 37047,
+      "upstream_bytes": 616798,
+      "data_time": "2026-12-19T14:23Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/integral-electrons-6-hour.json",
+      "path": "swpc/json/goes/primary/integral-electrons-6-hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 6764,
+      "upstream_bytes": 7331,
+      "data_time": "2026-12-19T13:20Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/integral-protons-6-hour.json",
+      "path": "swpc/json/goes/primary/integral-protons-6-hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 54625,
+      "upstream_bytes": 59104,
+      "data_time": "2026-12-19T13:15Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/magnetometers-6-hour.json",
+      "path": "swpc/json/goes/primary/magnetometers-6-hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 60396,
+      "upstream_bytes": 65407,
+      "data_time": "2026-12-19T13:25Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/xray-flares-7-day.json",
+      "path": "swpc/json/goes/primary/xray-flares-7-day.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 10683,
+      "upstream_bytes": 11436,
+      "data_time": "2026-12-18T21:20Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/xray-flares-latest.json",
+      "path": "swpc/json/goes/primary/xray-flares-latest.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 393,
+      "upstream_bytes": 421,
+      "data_time": "2026-12-19T13:25Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/xrays-1-day.json",
+      "path": "swpc/json/goes/primary/xrays-1-day.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 152447,
+      "upstream_bytes": 657602,
+      "data_time": "2026-12-19T13:25Z",
+      "ok": true
+    },
+    {
+      "url": "/json/goes/primary/xrays-6-hour.json",
+      "path": "swpc/json/goes/primary/xrays-6-hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 151601,
+      "upstream_bytes": 163603,
+      "data_time": "2026-12-19T13:24Z",
+      "ok": true
+    },
+    {
+      "url": "/json/ovation_aurora_latest.json",
+      "path": "swpc/json/ovation_aurora_latest.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 722943,
+      "upstream_bytes": 918431,
+      "data_time": "2026-12-19T14:45Z",
+      "ok": true
+    },
+    {
+      "url": "/json/planetary_k_index_1m.json",
+      "path": "swpc/json/planetary_k_index_1m.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 27418,
+      "upstream_bytes": 27925,
+      "data_time": "2026-12-19T13:23Z",
+      "ok": true
+    },
+    {
+      "url": "/json/rtsw/rtsw_ephemerides_1h.json",
+      "path": "swpc/json/rtsw/rtsw_ephemerides_1h.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 247255,
+      "upstream_bytes": 795867,
+      "data_time": "2026-12-19T13:00Z",
+      "ok": true
+    },
+    {
+      "url": "/json/rtsw/rtsw_mag_1m.json",
+      "path": "swpc/json/rtsw/rtsw_mag_1m.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 270920,
+      "upstream_bytes": 1634980,
+      "data_time": "2026-12-19T13:24Z",
+      "ok": true
+    },
+    {
+      "url": "/json/rtsw/rtsw_wind_1m.json",
+      "path": "swpc/json/rtsw/rtsw_wind_1m.json",
+      "status": 200,
+      "trimmed": true,
+      "selected_by": "timestamp",
+      "bytes": 486904,
+      "upstream_bytes": 2821586,
+      "data_time": "2026-12-19T13:23Z",
+      "ok": true
+    },
+    {
+      "url": "/json/solar-cycle/observed-solar-cycle-indices.json",
+      "path": "swpc/json/solar-cycle/observed-solar-cycle-indices.json",
+      "status": 200,
+      "trimmed": false,
+      "archive": true,
+      "bytes": 440045,
+      "upstream_bytes": 512758,
+      "data_time": null,
+      "ok": true
+    },
+    {
+      "url": "/json/solar_probabilities.json",
+      "path": "swpc/json/solar_probabilities.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 8717,
+      "upstream_bytes": 8717,
+      "data_time": "2026-12-18T00:00Z",
+      "ok": true
+    },
+    {
+      "url": "/json/solar_regions.json",
+      "path": "swpc/json/solar_regions.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 83410,
+      "upstream_bytes": 83410,
+      "data_time": "2026-12-18T10:53Z",
+      "ok": true
+    },
+    {
+      "url": "/products/alerts.json",
+      "path": "swpc/products/alerts.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 21530,
+      "upstream_bytes": 21560,
+      "data_time": "2026-12-18T14:57Z",
+      "ok": true
+    },
+    {
+      "url": "/products/geospace/propagated-solar-wind-1-hour.json",
+      "path": "swpc/products/geospace/propagated-solar-wind-1-hour.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 5870,
+      "upstream_bytes": 6719,
+      "data_time": "2026-12-19T14:23Z",
+      "ok": true
+    },
+    {
+      "url": "/products/noaa-planetary-k-index-forecast.json",
+      "path": "swpc/products/noaa-planetary-k-index-forecast.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 6853,
+      "upstream_bytes": 6907,
+      "data_time": "2026-12-22T00:00Z",
+      "ok": true
+    },
+    {
+      "url": "/products/noaa-planetary-k-index.json",
+      "path": "swpc/products/noaa-planetary-k-index.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 4580,
+      "upstream_bytes": 4631,
+      "data_time": "2026-12-19T09:00Z",
+      "ok": true
+    },
+    {
+      "url": "/products/noaa-scales.json",
+      "path": "swpc/products/noaa-scales.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 969,
+      "upstream_bytes": 1098,
+      "data_time": null,
+      "ok": true
+    },
+    {
+      "url": "/products/summary/10cm-flux.json",
+      "path": "swpc/products/summary/10cm-flux.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 46,
+      "upstream_bytes": 46,
+      "data_time": "2026-12-18T20:00Z",
+      "ok": true
+    },
+    {
+      "url": "/products/summary/solar-wind-mag-field.json",
+      "path": "swpc/products/summary/solar-wind-mag-field.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 56,
+      "upstream_bytes": 61,
+      "data_time": "2026-12-19T13:23Z",
+      "ok": true
+    },
+    {
+      "url": "/products/summary/solar-wind-speed.json",
+      "path": "swpc/products/summary/solar-wind-speed.json",
+      "status": 200,
+      "trimmed": false,
+      "bytes": 56,
+      "upstream_bytes": 59,
+      "data_time": "2026-12-19T13:23Z",
+      "ok": true
+    },
+    {
+      "url": "/text/3-day-forecast.txt",
+      "path": "swpc/text/3-day-forecast.txt",
+      "status": 200,
+      "bytes": 1855,
+      "upstream_bytes": 1855,
+      "data_time": null,
+      "ok": true
+    },
+    {
+      "url": "/text/discussion.txt",
+      "path": "swpc/text/discussion.txt",
+      "status": 200,
+      "bytes": 2247,
+      "upstream_bytes": 2247,
+      "data_time": null,
+      "ok": true
+    }
+  ]
+}
